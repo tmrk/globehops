@@ -1,19 +1,19 @@
 {
   "source": "OurAirports airports.csv and runways.csv (https://ourairports.com/data/) – public domain",
-  "generatedAt": "2026-11-28T13:17:41.969Z",
-  "upstreamCommit": "1e084138da34cf3497ced75ab0077dab8bed531b",
+  "generatedAt": "2026-11-29T13:35:35.631Z",
+  "upstreamCommit": "6ad5c76c6d890471a65c873b440adfff75befd54",
   "files": {
     "airports.csv": {
-      "sha256": "fe8548a0c8c63e868ab9575614d7ebc14c625119c1e4d2b065432ed930ce00fb",
-      "bytes": 12765133,
-      "lastModified": "Sat, 28 Nov 2026 02:53:56 GMT",
-      "rows": 86397
+      "sha256": "5bdf57b6b57221cdd4f527aab5d052a08553af7d2a808425b98765e9e144bc52",
+      "bytes": 12765913,
+      "lastModified": "Sun, 29 Nov 2026 02:53:51 GMT",
+      "rows": 86402
     },
     "runways.csv": {
-      "sha256": "e51215a90679dcbb653e8df68dde617b19c3f32754bddafe3a98505e6d3cdead",
-      "bytes": 4090686,
-      "lastModified": "Sat, 28 Nov 2026 02:53:57 GMT",
-      "rows": 49909
+      "sha256": "060162b8da8b55cb9b90713f945eeb25b117c7a90e8a44153f2eda6876197bce",
+      "bytes": 4091009,
+      "lastModified": "Sun, 29 Nov 2026 02:53:51 GMT",
+      "rows": 49913
     }
   },
   "criteria": {
@@ -25,9 +25,9 @@
   },
   "counts": {
     "airports": 2637,
-    "inputAirports": 86397,
-    "inputRunways": 49909,
-    "excludedType": 81117,
+    "inputAirports": 86402,
+    "inputRunways": 49913,
+    "excludedType": 81122,
     "excludedPosition": 0,
     "excludedReviewed": 1,
     "excludedNoRunway": 2642,
@@ -2807,7 +2807,7 @@
     "CON/MET": { "surface": "unknown", "count": 4 },
     "CON/MET-ROOF": { "surface": "unknown", "count": 2 },
     "CON/PAD": { "surface": "unknown", "count": 1 },
-    "CONC": { "surface": "concrete", "count": 3105 },
+    "CONC": { "surface": "concrete", "count": 3107 },
     "CONC-ASPH": { "surface": "paved", "count": 1 },
     "CONC-E": { "surface": "concrete", "count": 12 },
     "CONC-F": { "surface": "concrete", "count": 13 },
@@ -2825,7 +2825,7 @@
     "CONC/GRVL": { "surface": "unpaved", "count": 1 },
     "CONC/MTAL": { "surface": "unknown", "count": 1 },
     "CONC/TURF": { "surface": "unpaved", "count": 1 },
-    "CONCRETE": { "surface": "concrete", "count": 280 },
+    "CONCRETE": { "surface": "concrete", "count": 278 },
     "CONCRETE + GRASS. MTOM 2T": { "surface": "unpaved", "count": 1 },
     "CONCRETE AND ASP": { "surface": "unknown", "count": 1 },
     "CONCRETE AND TURF.": { "surface": "unpaved", "count": 1 },
@@ -2899,7 +2899,7 @@
     "GRAS": { "surface": "unknown", "count": 16 },
     "GRAS REINFORCED": { "surface": "unknown", "count": 1 },
     "GRAS TURF": { "surface": "unpaved", "count": 3 },
-    "GRASS": { "surface": "unpaved", "count": 1279 },
+    "GRASS": { "surface": "unpaved", "count": 1280 },
     "GRASS - HERBE  (AVION)": { "surface": "unpaved", "count": 1 },
     "GRASS - HERBE  (PLANEUR)": { "surface": "unpaved", "count": 1 },
     "GRASS - HERBE -> AVION - ULM": { "surface": "unpaved", "count": 1 },
@@ -3014,7 +3014,7 @@
     "GREY GRAVEL": { "surface": "unpaved", "count": 2 },
     "GREY SILT CLAY": { "surface": "unpaved", "count": 1 },
     "GROUND": { "surface": "unknown", "count": 27 },
-    "GRS": { "surface": "unpaved", "count": 2726 },
+    "GRS": { "surface": "unpaved", "count": 2727 },
     "GRS EMERGENCY STRIP": { "surface": "unpaved", "count": 1 },
     "GRS/GVL": { "surface": "unpaved", "count": 1 },
     "GRV": { "surface": "unknown", "count": 35 },
@@ -3046,7 +3046,7 @@
     "GRVL/GRASS": { "surface": "unpaved", "count": 1 },
     "GRVL/PIÇ": { "surface": "unpaved", "count": 1 },
     "GRVL/TURF": { "surface": "unpaved", "count": 1 },
-    "GVL": { "surface": "unpaved", "count": 1102 },
+    "GVL": { "surface": "unpaved", "count": 1103 },
     "H": { "surface": "unknown", "count": 2 },
     "HARD": { "surface": "unknown", "count": 14 },
     "HARD CLAY": { "surface": "unpaved", "count": 1 },
@@ -3110,7 +3110,7 @@
     "PIC": { "surface": "unknown", "count": 1 },
     "PIÇ": { "surface": "unknown", "count": 3 },
     "PIÇAARA": { "surface": "unknown", "count": 1 },
-    "PIÇARRA": { "surface": "unknown", "count": 118 },
+    "PIÇARRA": { "surface": "unknown", "count": 119 },
     "PIÇARRA GRAVEL": { "surface": "unpaved", "count": 6 },
     "PIERCED STEEL PLANKING / LANDING MATS / MEMBRANES": { "surface": "unpaved", "count": 22 },
     "PSP": { "surface": "unpaved", "count": 16 },
