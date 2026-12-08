@@ -1,19 +1,19 @@
 {
   "source": "OurAirports airports.csv and runways.csv (https://ourairports.com/data/) – public domain",
-  "generatedAt": "2026-12-07T15:47:16.958Z",
-  "upstreamCommit": "19a16f152d818cf3a7762f34d49106df89d1e629",
+  "generatedAt": "2026-12-08T15:43:30.492Z",
+  "upstreamCommit": "69874f68af39c46adab0c81217c8d0ce9cd39285",
   "files": {
     "airports.csv": {
-      "sha256": "9cd57b5d5553a332a43d44e69eb2f0c893c64cc8a0d19c8391b912c5d4783f39",
-      "bytes": 12776833,
-      "lastModified": "Mon, 07 Dec 2026 02:54:13 GMT",
-      "rows": 86492
+      "sha256": "5e88283473ea8c9bdc6b7cffc6f9c1c3a237b3905ec92335e21eea898da638dc",
+      "bytes": 12778106,
+      "lastModified": "Tue, 08 Dec 2026 02:53:55 GMT",
+      "rows": 86499
     },
     "runways.csv": {
-      "sha256": "1978bbf25835dda126fb8e33869b6755514bdb07f7949a209004ba79007dfcf6",
-      "bytes": 4092764,
-      "lastModified": "Mon, 07 Dec 2026 02:54:13 GMT",
-      "rows": 49943
+      "sha256": "910c759e074f1919a393cc031811e1638199e4b5eac8322ca41c10fbd276100e",
+      "bytes": 4093000,
+      "lastModified": "Tue, 08 Dec 2026 02:53:55 GMT",
+      "rows": 49947
     }
   },
   "criteria": {
@@ -25,12 +25,12 @@
   },
   "counts": {
     "airports": 2637,
-    "inputAirports": 86492,
-    "inputRunways": 49943,
-    "excludedType": 81212,
+    "inputAirports": 86499,
+    "inputRunways": 49947,
+    "excludedType": 81218,
     "excludedPosition": 0,
     "excludedReviewed": 1,
-    "excludedNoRunway": 2642,
+    "excludedNoRunway": 2643,
     "excludedClosed": 428,
     "excludedUncertain": 328,
     "excludedUnpaved": 474,
@@ -2799,7 +2799,7 @@
     "COMPACTED SAND": { "surface": "unpaved", "count": 2 },
     "COMPACTED SOIL": { "surface": "unknown", "count": 1 },
     "COMPOSITE": { "surface": "unknown", "count": 1 },
-    "CON": { "surface": "concrete", "count": 3707 },
+    "CON": { "surface": "concrete", "count": 3708 },
     "CON-ROOF": { "surface": "unknown", "count": 2 },
     "CON/ASP": { "surface": "paved", "count": 2 },
     "CON/GRS": { "surface": "unpaved", "count": 7 },
@@ -2878,7 +2878,7 @@
     "DIRT/ROCK": { "surface": "unpaved", "count": 1 },
     "DIRT/TURF": { "surface": "unpaved", "count": 2 },
     "DRY LAKE": { "surface": "unknown", "count": 1 },
-    "EARTH": { "surface": "unpaved", "count": 696 },
+    "EARTH": { "surface": "unpaved", "count": 697 },
     "EARTH/ASPHALT": { "surface": "unpaved", "count": 1 },
     "EARTH/SAND": { "surface": "unpaved", "count": 2 },
     "EARTH/SNOW": { "surface": "unpaved", "count": 1 },
@@ -3046,7 +3046,7 @@
     "GRVL/GRASS": { "surface": "unpaved", "count": 1 },
     "GRVL/PIÇ": { "surface": "unpaved", "count": 1 },
     "GRVL/TURF": { "surface": "unpaved", "count": 1 },
-    "GVL": { "surface": "unpaved", "count": 1106 },
+    "GVL": { "surface": "unpaved", "count": 1107 },
     "H": { "surface": "unknown", "count": 2 },
     "HARD": { "surface": "unknown", "count": 14 },
     "HARD CLAY": { "surface": "unpaved", "count": 1 },
@@ -3110,7 +3110,7 @@
     "PIC": { "surface": "unknown", "count": 1 },
     "PIÇ": { "surface": "unknown", "count": 3 },
     "PIÇAARA": { "surface": "unknown", "count": 1 },
-    "PIÇARRA": { "surface": "unknown", "count": 119 },
+    "PIÇARRA": { "surface": "unknown", "count": 120 },
     "PIÇARRA GRAVEL": { "surface": "unpaved", "count": 6 },
     "PIERCED STEEL PLANKING / LANDING MATS / MEMBRANES": { "surface": "unpaved", "count": 22 },
     "PSP": { "surface": "unpaved", "count": 16 },
