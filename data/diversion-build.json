@@ -1,19 +1,19 @@
 {
   "source": "OurAirports airports.csv and runways.csv (https://ourairports.com/data/) – public domain",
-  "generatedAt": "2026-12-11T21:06:35.994Z",
-  "upstreamCommit": "b025de815aa02d2f0e4de740fb469f73d130e5ce",
+  "generatedAt": "2026-12-13T19:17:49.557Z",
+  "upstreamCommit": "41d7249ba8ce1dee3e6224ef419b4796041b9206",
   "files": {
     "airports.csv": {
-      "sha256": "fc01f53f6bf92a1082836cc6d0c80d4cb35182c8003555f4e56ec60c90765921",
-      "bytes": 12779324,
-      "lastModified": "Fri, 11 Dec 2026 02:53:56 GMT",
-      "rows": 86508
+      "sha256": "64efa8612eb5b762d6e51554ed81c185be28513ece439704f20fc7a14e2feb9a",
+      "bytes": 12780610,
+      "lastModified": "Sun, 13 Dec 2026 02:54:00 GMT",
+      "rows": 86517
     },
     "runways.csv": {
-      "sha256": "4d03c6653baf6388a7f32773446be39d7a1e4ef7865e1871f20c9261558a4dc9",
-      "bytes": 4093498,
-      "lastModified": "Fri, 11 Dec 2026 02:53:56 GMT",
-      "rows": 49952
+      "sha256": "1098cf838e0a77e291f09f6ed7adcd6845d2b60d269ccd8f1b94a9fad8742879",
+      "bytes": 4093616,
+      "lastModified": "Sun, 13 Dec 2026 02:54:00 GMT",
+      "rows": 49954
     }
   },
   "criteria": {
@@ -25,9 +25,9 @@
   },
   "counts": {
     "airports": 2637,
-    "inputAirports": 86508,
-    "inputRunways": 49952,
-    "excludedType": 81226,
+    "inputAirports": 86517,
+    "inputRunways": 49954,
+    "excludedType": 81235,
     "excludedPosition": 0,
     "excludedReviewed": 1,
     "excludedNoRunway": 2644,
@@ -2699,7 +2699,7 @@
     "ASHP": { "surface": "unknown", "count": 1 },
     "ASHPALT": { "surface": "unknown", "count": 1 },
     "ASHPHALT": { "surface": "unknown", "count": 1 },
-    "ASP": { "surface": "asphalt", "count": 11410 },
+    "ASP": { "surface": "asphalt", "count": 11411 },
     "ASP-G": { "surface": "asphalt", "count": 1 },
     "ASP/CON": { "surface": "paved", "count": 9 },
     "ASP/CONC": { "surface": "paved", "count": 2 },
@@ -2799,7 +2799,7 @@
     "COMPACTED SAND": { "surface": "unpaved", "count": 2 },
     "COMPACTED SOIL": { "surface": "unknown", "count": 1 },
     "COMPOSITE": { "surface": "unknown", "count": 1 },
-    "CON": { "surface": "concrete", "count": 3709 },
+    "CON": { "surface": "concrete", "count": 3710 },
     "CON-ROOF": { "surface": "unknown", "count": 2 },
     "CON/ASP": { "surface": "paved", "count": 2 },
     "CON/GRS": { "surface": "unpaved", "count": 7 },

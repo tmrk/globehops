@@ -3,10 +3,10 @@
   "release": "2026f",
   "license": "ODbL-1.0",
   "attribution": "Contains information from timezone-boundary-builder, which is made available under the Open Database License (ODbL); boundaries derived from OpenStreetMap © OpenStreetMap contributors.",
-  "generatedAt": "2026-12-11T21:06:34.551Z",
-  "airportsContentHash": "1f5bd86961744e924f9ef968946202e0447a0545dafb263277591bca983f69e1",
+  "generatedAt": "2026-12-13T19:17:48.520Z",
+  "airportsContentHash": "3da607454c927252e79190a16aa57fa95f8aed7b473f79b533e4e6c23240500d",
   "counts": {
-    "airports": 9933,
+    "airports": 9930,
     "zones": 387,
     "nearest": 0,
     "overrides": 1
