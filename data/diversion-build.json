@@ -1,18 +1,18 @@
 {
   "source": "OurAirports airports.csv and runways.csv (https://ourairports.com/data/) – public domain",
-  "generatedAt": "2026-12-16T00:34:03.930Z",
-  "upstreamCommit": "b7e947c592a80ece8706de53e3c7d892b201593e",
+  "generatedAt": "2026-12-16T15:30:22.249Z",
+  "upstreamCommit": "0ec71d52c0edb9cba004158ff72109191b0be96f",
   "files": {
     "airports.csv": {
-      "sha256": "e6939b1ccde0e11bd577429408457b33a5cb874c51a09d78efebf0b3c6530fed",
-      "bytes": 12782154,
-      "lastModified": "Tue, 15 Dec 2026 02:53:51 GMT",
-      "rows": 86530
+      "sha256": "59d6dd5e2caf6c7fe6ef44d7d61b2d8f5d98698cf3f9879437e55631a95b262e",
+      "bytes": 12785388,
+      "lastModified": "Wed, 16 Dec 2026 02:53:57 GMT",
+      "rows": 86551
     },
     "runways.csv": {
       "sha256": "7bac23af688559ef73ab1bc5920363699afca79ece58c695052b75ad70dff687",
       "bytes": 4093190,
-      "lastModified": "Tue, 15 Dec 2026 02:53:51 GMT",
+      "lastModified": "Wed, 16 Dec 2026 02:53:57 GMT",
       "rows": 49955
     }
   },
@@ -25,9 +25,9 @@
   },
   "counts": {
     "airports": 2640,
-    "inputAirports": 86530,
+    "inputAirports": 86551,
     "inputRunways": 49955,
-    "excludedType": 81245,
+    "excludedType": 81266,
     "excludedPosition": 0,
     "excludedReviewed": 1,
     "excludedNoRunway": 2644,
