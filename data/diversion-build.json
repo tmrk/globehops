@@ -1,19 +1,19 @@
 {
   "source": "OurAirports airports.csv and runways.csv (https://ourairports.com/data/) – public domain",
-  "generatedAt": "2026-12-14T21:14:34.671Z",
-  "upstreamCommit": "085194b3e688c3456ef8d2322f89f0d9b99fafbf",
+  "generatedAt": "2026-12-16T00:34:03.930Z",
+  "upstreamCommit": "b7e947c592a80ece8706de53e3c7d892b201593e",
   "files": {
     "airports.csv": {
-      "sha256": "accb930f25d580781f53ab931265ffbe532966599849dbf74aab7a80cdd89476",
-      "bytes": 12781953,
-      "lastModified": "Mon, 14 Dec 2026 02:53:59 GMT",
-      "rows": 86529
+      "sha256": "e6939b1ccde0e11bd577429408457b33a5cb874c51a09d78efebf0b3c6530fed",
+      "bytes": 12782154,
+      "lastModified": "Tue, 15 Dec 2026 02:53:51 GMT",
+      "rows": 86530
     },
     "runways.csv": {
-      "sha256": "550048b56a508e1cfde34a9dbd06ed09f7f1b62b60afb2b4a7ada269b076a5ce",
-      "bytes": 4093217,
-      "lastModified": "Mon, 14 Dec 2026 02:53:59 GMT",
-      "rows": 49954
+      "sha256": "7bac23af688559ef73ab1bc5920363699afca79ece58c695052b75ad70dff687",
+      "bytes": 4093190,
+      "lastModified": "Tue, 15 Dec 2026 02:53:51 GMT",
+      "rows": 49955
     }
   },
   "criteria": {
@@ -25,9 +25,9 @@
   },
   "counts": {
     "airports": 2640,
-    "inputAirports": 86529,
-    "inputRunways": 49954,
-    "excludedType": 81244,
+    "inputAirports": 86530,
+    "inputRunways": 49955,
+    "excludedType": 81245,
     "excludedPosition": 0,
     "excludedReviewed": 1,
     "excludedNoRunway": 2644,
@@ -3193,7 +3193,7 @@
     "TRTD-DIRT-F": { "surface": "unpaved", "count": 1 },
     "TRTD-DIRT-P": { "surface": "unpaved", "count": 2 },
     "TUEF": { "surface": "unknown", "count": 1 },
-    "TURF": { "surface": "unpaved", "count": 8969 },
+    "TURF": { "surface": "unpaved", "count": 8970 },
     "TURF / GRASS": { "surface": "unpaved", "count": 1 },
     "TURF / GRAVEL": { "surface": "unpaved", "count": 1 },
     "TURF / SNOW": { "surface": "unpaved", "count": 1 },
