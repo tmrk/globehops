@@ -1,18 +1,18 @@
 {
   "source": "OurAirports airports.csv and runways.csv (https://ourairports.com/data/) – public domain",
-  "generatedAt": "2026-12-16T15:30:22.249Z",
-  "upstreamCommit": "0ec71d52c0edb9cba004158ff72109191b0be96f",
+  "generatedAt": "2026-12-17T11:06:09.057Z",
+  "upstreamCommit": "81d033370f5aaf2130c10bcfc39dd6637626d4f0",
   "files": {
     "airports.csv": {
-      "sha256": "59d6dd5e2caf6c7fe6ef44d7d61b2d8f5d98698cf3f9879437e55631a95b262e",
-      "bytes": 12785388,
-      "lastModified": "Wed, 16 Dec 2026 02:53:57 GMT",
-      "rows": 86551
+      "sha256": "b5fc2447cbf57fcf6ab90c8008ccfa7af33d0bd995d0cd0d17d0ab13e0fbb363",
+      "bytes": 12790372,
+      "lastModified": "Thu, 17 Dec 2026 02:53:53 GMT",
+      "rows": 86581
     },
     "runways.csv": {
-      "sha256": "7bac23af688559ef73ab1bc5920363699afca79ece58c695052b75ad70dff687",
-      "bytes": 4093190,
-      "lastModified": "Wed, 16 Dec 2026 02:53:57 GMT",
+      "sha256": "7102703b7dc1303b502dff7e58f39aeede00962a757adf4bb65bd57bad6ebbcf",
+      "bytes": 4093189,
+      "lastModified": "Thu, 17 Dec 2026 02:53:53 GMT",
       "rows": 49955
     }
   },
@@ -25,9 +25,9 @@
   },
   "counts": {
     "airports": 2640,
-    "inputAirports": 86551,
+    "inputAirports": 86581,
     "inputRunways": 49955,
-    "excludedType": 81266,
+    "excludedType": 81296,
     "excludedPosition": 0,
     "excludedReviewed": 1,
     "excludedNoRunway": 2644,
@@ -42,7 +42,7 @@
     "lightingUnknown": 0
   },
   "limitations": "Potential diversion airports and modelled coverage only; not an operator’s authorisation. Runway evidence cannot establish operational suitability: RFFS, hours, weather, NOTAMs, approach aids, fuel, pavement strength and permission (including military access) are unknown. Lighting is recorded, not required.",
-  "contentHash": "9d3eb5dacafa0c3cdae4d0db472216422debdd42932992c455d69dd93892d4d1",
+  "contentHash": "287c3547e51a86a32fa7d4955d757bb2d0ace986dc9d060ba8546a750241a5fd",
   "selectedRunways": [
     [3, 233754, 1],
     [8, 237996, 1],
