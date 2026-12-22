@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-19T10:11:30.157Z",
+  "generatedAt": "2026-12-22T11:49:54.869Z",
   "source": "OurAirports (https://ourairports.com/data/) – public domain",
-  "upstreamCommit": "d1f7235c9ac8b4356cc8626fd2d70604a241a25a",
+  "upstreamCommit": "94e1aa5ecf4c882269de48952bcabd4f00deee78",
   "files": {
     "airports.csv": {
-      "sha256": "d8a9cee539e81664fd926483579c010b4d0f861da198e9b13f66f2938a931f89",
-      "bytes": 12790649,
-      "lastModified": "Sat, 19 Dec 2026 02:54:05 GMT",
-      "rows": 86582
+      "sha256": "8de02b2b84e2188775173fc6b12e6efcc0a9f0266101df4171c5a2078d452f96",
+      "bytes": 12791881,
+      "lastModified": "Tue, 22 Dec 2026 02:54:07 GMT",
+      "rows": 86592
     },
     "countries.csv": {
       "sha256": "2a9dbee691125b0cdb8ceb5fe227c48c903f99c488963b8e53e2ab366521c639",
       "bytes": 24583,
-      "lastModified": "Sat, 19 Dec 2026 02:54:05 GMT",
+      "lastModified": "Tue, 22 Dec 2026 02:54:07 GMT",
       "rows": 249
     },
     "regions.csv": {
       "sha256": "bc2847233583793e987545674407e44bf898d7b1baaeea798cb07dd37da4a503",
       "bytes": 485515,
-      "lastModified": "Sat, 19 Dec 2026 02:54:05 GMT",
+      "lastModified": "Tue, 22 Dec 2026 02:54:07 GMT",
       "rows": 3989
     }
   },
@@ -27,5 +27,5 @@
     "scheduled": 4331,
     "withIata": 9052
   },
-  "contentHash": "22d252e8a9a860c9b6527819a5197cf08b8114b031a1e31620b2f6f2e7412e23"
+  "contentHash": "58a8814a036f2630a85042c20b0176ed150359f5d5762d6b11e2f52fe5d8667b"
 }

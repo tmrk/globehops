@@ -1,19 +1,19 @@
 {
   "source": "OurAirports airports.csv and runways.csv (https://ourairports.com/data/) – public domain",
-  "generatedAt": "2026-12-19T10:12:15.455Z",
-  "upstreamCommit": "d1f7235c9ac8b4356cc8626fd2d70604a241a25a",
+  "generatedAt": "2026-12-22T11:50:37.284Z",
+  "upstreamCommit": "94e1aa5ecf4c882269de48952bcabd4f00deee78",
   "files": {
     "airports.csv": {
-      "sha256": "d8a9cee539e81664fd926483579c010b4d0f861da198e9b13f66f2938a931f89",
-      "bytes": 12790649,
-      "lastModified": "Sat, 19 Dec 2026 02:54:05 GMT",
-      "rows": 86582
+      "sha256": "8de02b2b84e2188775173fc6b12e6efcc0a9f0266101df4171c5a2078d452f96",
+      "bytes": 12791881,
+      "lastModified": "Tue, 22 Dec 2026 02:54:07 GMT",
+      "rows": 86592
     },
     "runways.csv": {
-      "sha256": "7102703b7dc1303b502dff7e58f39aeede00962a757adf4bb65bd57bad6ebbcf",
-      "bytes": 4093189,
-      "lastModified": "Sat, 19 Dec 2026 02:54:05 GMT",
-      "rows": 49955
+      "sha256": "95fd8290f8ab0170ab63940bdb17a4a6c8dbffe12e9cf381a583cccc1541de68",
+      "bytes": 4093418,
+      "lastModified": "Tue, 22 Dec 2026 02:54:07 GMT",
+      "rows": 49958
     }
   },
   "criteria": {
@@ -25,9 +25,9 @@
   },
   "counts": {
     "airports": 2640,
-    "inputAirports": 86582,
-    "inputRunways": 49955,
-    "excludedType": 81297,
+    "inputAirports": 86592,
+    "inputRunways": 49958,
+    "excludedType": 81307,
     "excludedPosition": 0,
     "excludedReviewed": 1,
     "excludedNoRunway": 2644,
@@ -42,7 +42,7 @@
     "lightingUnknown": 0
   },
   "limitations": "Potential diversion airports and modelled coverage only; not an operator’s authorisation. Runway evidence cannot establish operational suitability: RFFS, hours, weather, NOTAMs, approach aids, fuel, pavement strength and permission (including military access) are unknown. Lighting is recorded, not required.",
-  "contentHash": "287c3547e51a86a32fa7d4955d757bb2d0ace986dc9d060ba8546a750241a5fd",
+  "contentHash": "8169d698a5f58e11196d9616ba4c5d24f757ef4f9d17833decf36b851031c40f",
   "selectedRunways": [
     [3, 233754, 1],
     [8, 237996, 1],
@@ -2688,7 +2688,7 @@
   "surfaceMapping": {
     "?STEEL?": { "surface": "unknown", "count": 1 },
     "'CONCRETE'": { "surface": "unknown", "count": 1 },
-    "(blank)": { "surface": "unknown", "count": 1213 },
+    "(blank)": { "surface": "unknown", "count": 1212 },
     "A": { "surface": "unknown", "count": 8 },
     "ALUM": { "surface": "unknown", "count": 8 },
     "ALUM-DECK": { "surface": "unknown", "count": 1 },
@@ -2903,7 +2903,7 @@
     "GRAS": { "surface": "unknown", "count": 16 },
     "GRAS REINFORCED": { "surface": "unknown", "count": 1 },
     "GRAS TURF": { "surface": "unpaved", "count": 3 },
-    "GRASS": { "surface": "unpaved", "count": 1283 },
+    "GRASS": { "surface": "unpaved", "count": 1284 },
     "GRASS - HERBE  (AVION)": { "surface": "unpaved", "count": 1 },
     "GRASS - HERBE  (PLANEUR)": { "surface": "unpaved", "count": 1 },
     "GRASS - HERBE -> AVION - ULM": { "surface": "unpaved", "count": 1 },
@@ -2990,7 +2990,7 @@
     "GRASSS": { "surface": "unpaved", "count": 1 },
     "GRASSY": { "surface": "unpaved", "count": 1 },
     "GRAV": { "surface": "unknown", "count": 5 },
-    "GRAVEL": { "surface": "unpaved", "count": 376 },
+    "GRAVEL": { "surface": "unpaved", "count": 377 },
     "GRAVEL (COVERED WITH A TARP)": { "surface": "unpaved", "count": 1 },
     "GRAVEL / CINDERS / CRUSHED ROCK / CORAL/SHELLS / SLAG": { "surface": "unpaved", "count": 10 },
     "GRAVEL / GRASS": { "surface": "unpaved", "count": 1 },
@@ -2999,6 +2999,7 @@
     "GRAVEL-F": { "surface": "unpaved", "count": 15 },
     "GRAVEL-G": { "surface": "unpaved", "count": 43 },
     "GRAVEL-P": { "surface": "unpaved", "count": 20 },
+    "GRAVEL, GRASS": { "surface": "unpaved", "count": 2 },
     "GRAVEL, GRASS / SOD": { "surface": "unpaved", "count": 1 },
     "GRAVEL, TRTD": { "surface": "unpaved", "count": 1 },
     "GRAVEL/ASPHALT": { "surface": "unpaved", "count": 1 },
