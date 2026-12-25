@@ -1,19 +1,19 @@
 {
   "source": "OurAirports airports.csv and runways.csv (https://ourairports.com/data/) – public domain",
-  "generatedAt": "2026-12-23T11:41:01.294Z",
-  "upstreamCommit": "0a94ee13350a96ed1572b891f7f66abe30a39b3b",
+  "generatedAt": "2026-12-25T11:40:23.086Z",
+  "upstreamCommit": "0923161ce2b82aa6eb3f6342c404ecd1ea5d0874",
   "files": {
     "airports.csv": {
-      "sha256": "483b12afa32ba9aea47615fefef0f9250dfdc8a0bd5a53cd3d8256749b0e5204",
-      "bytes": 12792508,
-      "lastModified": "Wed, 23 Dec 2026 02:54:47 GMT",
-      "rows": 86597
+      "sha256": "6580b6598505f8965c96f48dd2409a5891d18250860ab2b519ca6466d7b2dc5b",
+      "bytes": 12793195,
+      "lastModified": "Fri, 25 Dec 2026 02:54:05 GMT",
+      "rows": 86601
     },
     "runways.csv": {
-      "sha256": "95fd8290f8ab0170ab63940bdb17a4a6c8dbffe12e9cf381a583cccc1541de68",
-      "bytes": 4093418,
-      "lastModified": "Wed, 23 Dec 2026 02:54:47 GMT",
-      "rows": 49958
+      "sha256": "1c3d2d12f96784f2efd2b749d8134af9f2a4142c908f68bf28ccc9bb9a3e2e7f",
+      "bytes": 4093481,
+      "lastModified": "Fri, 25 Dec 2026 02:54:03 GMT",
+      "rows": 49959
     }
   },
   "criteria": {
@@ -25,14 +25,14 @@
   },
   "counts": {
     "airports": 2640,
-    "inputAirports": 86597,
-    "inputRunways": 49958,
-    "excludedType": 81312,
+    "inputAirports": 86601,
+    "inputRunways": 49959,
+    "excludedType": 81315,
     "excludedPosition": 0,
     "excludedReviewed": 1,
-    "excludedNoRunway": 2644,
+    "excludedNoRunway": 2645,
     "excludedClosed": 429,
-    "excludedUncertain": 329,
+    "excludedUncertain": 330,
     "excludedUnpaved": 474,
     "excludedLength": 2583,
     "excludedWidth": 517,
@@ -2828,7 +2828,7 @@
     "CONC/GRVL": { "surface": "unpaved", "count": 1 },
     "CONC/MTAL": { "surface": "unknown", "count": 1 },
     "CONC/TURF": { "surface": "unpaved", "count": 1 },
-    "CONCRETE": { "surface": "concrete", "count": 280 },
+    "CONCRETE": { "surface": "concrete", "count": 281 },
     "CONCRETE + GRASS. MTOM 2T": { "surface": "unpaved", "count": 1 },
     "CONCRETE AND ASP": { "surface": "unknown", "count": 1 },
     "CONCRETE AND TURF.": { "surface": "unpaved", "count": 1 },
